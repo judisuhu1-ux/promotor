@@ -6,6 +6,7 @@ function linkhokicuan303(){location.replace("https://promotornya.pages.dev/0sewa
 function linkmega38(){location.replace("https://promotornya.pages.dev/0sewa1/");}
 function linkfifa234(){location.replace("https://promotornya.pages.dev/0sewa1//");}
 function linkstarbet178(){location.replace("https://promotornya.pages.dev/0sewa1/");}
+function linkbkhoki() {location.replace("https://promotornya.pages.dev/0sewa1/");}
 //
 function linkqqviva() {location.replace("https://www.qqviva04.com/");}
 function linkqqmobil() {location.replace("https://t.ly/qqmobil");}
