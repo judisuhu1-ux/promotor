@@ -1,6 +1,6 @@
 function linknama() {location.replace("https://promotornya.pages.dev/0sewa1/");}
 function linkgg() {location.replace("https://google.com/");}
-function linkkeretekbet() {location.replace("https://mampirduluw.pages.dev/");}
+function linkkeretekbet() {location.replace("https://promotornya.pages.dev/0sewa1/");}
 function linksobet88() {location.replace("https://sobet88hkgc.cyou/");}
 function linkcoin303() {location.replace("https://promotornya.pages.dev/0sewa1/");}
 function linknekojp88() {location.replace("https://promotornya.pages.dev/0sewa1/");}
