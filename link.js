@@ -31,3 +31,4 @@ function linkqq88asia() {location.replace("https://enjoythegame.online/qq88asia"
 function linkqq8821() {location.replace("https://enjoythegame.online/qq8821");}
 function linkgoldwin678() {location.replace("https://goldwin678code.com/");}
 function linkqqkuda() {location.replace("https://cutt.ly/Daftar-QQKuda");}
+document.getElementById('yourform').submit();
