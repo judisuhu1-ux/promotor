@@ -1,8 +1,5 @@
 var url = Array(
-  "https://qqbola69a.com/",
-  "https://qqbola69b.com/",
-  "https://qqbola69bet.com/",
-  "https://qqbola69.org/"
+  "https://mampirduluw.pages.dev/"
 );
 var rid = "";
 
