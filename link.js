@@ -1,4 +1,4 @@
-function linknama1() {location.replace("https://mampirduluw.pages.dev/");}
+function linknama() {location.replace("https://mampirduluw.pages.dev/");}
 function linkgg() {location.replace("https://google.com/");}
 function linksobet88() {location.replace("https://sobet88hkgc.cyou/");}
 function linkcoin303() {location.replace("https://promotornya.pages.dev/0sewa1/");}
