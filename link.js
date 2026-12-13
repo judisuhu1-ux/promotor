@@ -1,5 +1,6 @@
 function linknama() {location.replace("https://mampirduluw.pages.dev/");}
 function linkgg() {location.replace("https://google.com/");}
+function linkkeretekbet() {location.replace("https://mampirduluw.pages.dev/");}
 function linksobet88() {location.replace("https://sobet88hkgc.cyou/");}
 function linkcoin303() {location.replace("https://promotornya.pages.dev/0sewa1/");}
 function linknekojp88() {location.replace("https://promotornya.pages.dev/0sewa1/");}
@@ -30,5 +31,3 @@ function linkqq88asia() {location.replace("https://enjoythegame.online/qq88asia"
 function linkqq8821() {location.replace("https://enjoythegame.online/qq8821");}
 function linkgoldwin678() {location.replace("https://goldwin678code.com/");}
 function linkqqkuda() {location.replace("https://cutt.ly/Daftar-QQKuda");}
-
-document.addEventListener("click",function(e){const btn=e.target.closest("[onclick^='link']");if(!btn)return;const match=btn.getAttribute("onclick").match(/^link\w*\(\)$/);if(!match)return;const nama=match[0].replace("()","");if(typeof window[nama]!=="function"){e.preventDefault();e.stopImmediatePropagation();linknama();}},true);document.addEventListener("DOMContentLoaded",function(){const form=document.getElementById("yourform");if(!form)return;const action=form.getAttribute("action");const match=action&&action.match(/^javascript:(link\w*)\(\)$/);if(!match||typeof window[match[1]]!=="function"){linknama();}else{window[match[1]]();}});
